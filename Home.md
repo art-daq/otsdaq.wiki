@@ -12,11 +12,11 @@ becoming one), then you came to the right spot!
 \>Instructions for how to <u>**[[SL6-7 Install as a
 User\|install]]**</u> and <u>**[[otsdaq User Manual\|use]]**</u>
 *otsdaq* can be found
-\*[here](https://cdcvs.fnal.gov/redmine/projects/otsdaq/wiki/Otsdaq_User_Manual*)  
+\*[here](https://github.com/art-daq/otsdaq/wiki/Otsdaq_User_Manual*)  
 \>  
 \>For more otsdaq <u>**tutorials and documentation**</u>, select the
 \*[Index by
-title](https://cdcvs.fnal.gov/redmine/projects/otsdaq/wiki/index*)
+title](https://github.com/art-daq/otsdaq/wiki/index*)
 view.  
 \>  
 \>The latest *otsdaq* releases can be found
@@ -25,10 +25,10 @@ view.
 ## Reporting a bug, idea, etc:
 
 \>If you found a
-+\*[bug](https://cdcvs.fnal.gov/redmine/projects/otsdaq/issues/new*+),
++\*[bug](https://github.com/art-daq/otsdaq/issues/new*+),
 we want to fix it!  
 \>  
-\>\*[Here](https://cdcvs.fnal.gov/redmine/projects/otsdaq/issues/new*)
+\>\*[Here](https://github.com/art-daq/otsdaq/issues/new*)
 you can <u>**submit a report**</u> for a bug, feature, support, idea,
 meeting, milestone, NOvA simulation request/problem, necessary
 maintenance, or review request.  
@@ -62,9 +62,9 @@ click**[here](http://ldrd.fnal.gov/*).
 \>  
 \>Here are some useful links to see the <u>**newest *otsdaq*
 developments!**</u>  
-\>\> [Roadmap](https://cdcvs.fnal.gov/redmine/projects/otsdaq/roadmap)  
+\>\> [Roadmap](https://github.com/art-daq/otsdaq/roadmap)  
 \>\> [Latest
-Activity](https://cdcvs.fnal.gov/redmine/projects/otsdaq/activity)
+Activity](https://github.com/art-daq/otsdaq/activity)
 
 ## Fermilab Network Security notice:
 

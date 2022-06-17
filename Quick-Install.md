@@ -6,12 +6,12 @@ Here are the instructions for the quickest install of **Off-the-Shelf
 DAQ**. The result will be a folder called **ots/** with the source code
 updated and compiled (please let us know if you have problems by opening
 a ticket
-[here](https://cdcvs.fnal.gov/redmine/projects/otsdaq/issues/new) if you
+[here](https://github.com/art-daq/otsdaq/issues/new) if you
 have issues):
 
 \# Find a Scientific Linux 7 machine, and download the install script
 here:
-[otsdaq_utilities/tools/quick_ots_install.sh](https://cdcvs.fnal.gov/redmine/projects/otsdaq/repository/utilities/revisions/develop/raw/tools/quick_ots_install.sh)
+[otsdaq_utilities/tools/quick_ots_install.sh](https://github.com/art-daq/otsdaq/repository/utilities/revisions/develop/raw/tools/quick_ots_install.sh)
 
 \# If you have root access, switch to root, if not you can try running
 as yourself (but if it fails, you will need root access):

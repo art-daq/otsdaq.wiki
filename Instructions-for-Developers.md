@@ -9,7 +9,7 @@ installing to a UPS product area, so it is most useful for development
 and testing, not for **creating** release packages and tarballs.
 
 The quick start install script is here:
-https://cdcvs.fnal.gov/redmine/projects/otsdaq/repository/demo/revisions/develop/raw/tools/quick-mrb-start.sh
+https://github.com/art-daq/otsdaq/repository/demo/revisions/develop/raw/tools/quick-mrb-start.sh
 (https://goo.gl/rm1Ir1)
 
 MRB: [[mrb:]]
@@ -64,7 +64,7 @@ products:
     mkdir /path/to/products/area # Should be DIFFERENT than where you intend to install otsdaq (for example: otsdaqPrj/otsdaq-mrb-base for otsdaq and otsdaqPrj/products for the products)
     cd /path/to/products/area # e.g. /data/ups
     export PRODUCTS=$PWD
-    wget https://cdcvs.fnal.gov/redmine/projects/otsdaq/repository/utilities/revisions/develop/raw/tools/ProductsUpdate.py
+    wget https://github.com/art-daq/otsdaq/repository/utilities/revisions/develop/raw/tools/ProductsUpdate.py
     python ProductsUpdate.py
 
 Otherwise… (here is the link to [artdaq
@@ -111,17 +111,17 @@ bundles](http://scisoft.fnal.gov/scisoft/bundles/artdaq_demo/) and to
 
 If you have write access to the repositories:
 
-    mrb gitCheckout ssh://p-otsdaq@cdcvs.fnal.gov/cvs/projects/otsdaq
-    mrb gitCheckout -d otsdaq_utilities ssh://p-otsdaq@cdcvs.fnal.gov/cvs/projects/otsdaq-utilities
-    mrb gitCheckout -d otsdaq_components ssh://p-components@cdcvs.fnal.gov/cvs/projects/components
-    mrb gitCheckout -d otsdaq_demo ssh://p-otsdaq@cdcvs.fnal.gov/cvs/projects/otsdaq-demo
+    mrb gitCheckout https://github.com/art-daq/otsdaq.git
+    mrb gitCheckout -d otsdaq_utilities https://github.com/art-daq/otsdaq_utilities.git
+    mrb gitCheckout -d otsdaq_components https://github.com/art-daq/otsdaq_components.git
+    mrb gitCheckout -d otsdaq_demo https://github.com/art-daq/otsdaq_demo.git
 
 Otherwise for read-only access to the repositories:
 
-    mrb gitCheckout -b develop http://cdcvs.fnal.gov/projects/otsdaq
-    mrb gitCheckout -b develop -d otsdaq_utilities http://cdcvs.fnal.gov/projects/otsdaq-utilities
-    mrb gitCheckout -b develop -d otsdaq_components http://cdcvs.fnal.gov/projects/components
-    mrb gitCheckout -b develop -d otsdaq_demo http://cdcvs.fnal.gov/projects/otsdaq-demo
+    mrb gitCheckout -b develop https://github.com/art-daq/otsdaq.git
+    mrb gitCheckout -b develop -d otsdaq_utilities https://github.com/art-daq/otsdaq_utilities.git
+    mrb gitCheckout -b develop -d otsdaq_components https://github.com/art-daq/otsdaq_components.git
+    mrb gitCheckout -b develop -d otsdaq_demo https://github.com/art-daq/otsdaq_demo.git
 
 ## Finally, build the products
 
@@ -242,17 +242,17 @@ For example, first copy the configuration provided through MRB:
 
 ### Read-Only Mode Checkout Instructions
 
-    git clone http://cdcvs.fnal.gov/projects/otsdaq(,-firmware,-utilities,-web,-demo)
+    git clone https://github.com/art-daq/otsdaq.git(,-firmware,-utilities,-web,-demo)
 
 ### Read-Write Mode Checkout Instructions
 
      
-    git clone ssh://p-otsdaq@cdcvs.fnal.gov/cvs/projects/otsdaq(,-firmware,-utilities,-web,-demo)
+    git clone https://github.com/art-daq/otsdaq.git(,-firmware,-utilities,-web,-demo)
 
 To check out an individual repository (for example “firmware”):
 
      
-    git clone ssh://p-otsdaq@cdcvs.fnal.gov/cvs/projects/otsdaq-firmware
+    git clone https://github.com/art-daq/otsdaq.git-firmware
 
 ## Instructions for otsdaq-web (firmware and software project navigator)
 

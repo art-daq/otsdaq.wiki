@@ -67,14 +67,14 @@ Edit /etc/gdm/custom.conf:
     MRB_PROJECT=otsdaq mrb newDev -f -q e20:s112:prof
     source localProducts*/setup
     cd srcs
-    git clone https://cdcvs.fnal.gov/projects/otsdaq-demo otsdaq_demo
+    git clone https://github.com/art-daq/otsdaq_demo.git otsdaq_demo
     mrb uc
     cd ..
     ln -s srcs/otsdaq_demo/tools/setup_ots.sh
     source setup_ots.sh
     mz
 
-### Firefox Bookmarks http://otsdaq.fnal.gov https://cdcvs.fnal.gov/redmine/projects/otsdaq/wiki http://otsdaq:2015/urn:xdaq-application:lid=200/#1 http://otsdaq:2015/urn:xdaq-application:lid=290/Verify?code=fa37#1
+### Firefox Bookmarks http://otsdaq.fnal.gov https://github.com/art-daq/otsdaq/wiki http://otsdaq:2015/urn:xdaq-application:lid=200/#1 http://otsdaq:2015/urn:xdaq-application:lid=290/Verify?code=fa37#1
 
 ### Start OTSDAQ.desktop
 

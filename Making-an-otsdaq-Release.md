@@ -12,7 +12,7 @@ otsdaq_demo), start release flow for new tag (e.g. v1_01_02)
 
   
 Can check existing tags here:
-https://cdcvs.fnal.gov/redmine/projects/otsdaq/repository?utf8=%E2%9C%93&rev=master  
+https://github.com/art-daq/otsdaq/repository?utf8=%E2%9C%93&rev=master  
 May have to do ‘git flow init’, it will ask questions  
 \>“master” for production release  
 \>“develop” for next release integration  
@@ -108,15 +108,15 @@ parameter, but might be hard because of all the things that happen at
 
 The ultimate test is if you can install (and use tutorials with new
 version tag):  
-https://cdcvs.fnal.gov/redmine/projects/otsdaq/wiki/SL6-7_Install_as_a\_User
+https://github.com/art-daq/otsdaq/wiki/SL6-7_Install_as_a\_User
 
 Also, make sure to update the web source code documentation:  
 [[Updating web source code documentation]]
 
 ## Update wiki
 
-https://cdcvs.fnal.gov/redmine/projects/otsdaq/wiki  
+https://github.com/art-daq/otsdaq/wiki  
 Should announce latest tag release at top of wiki
 
-https://cdcvs.fnal.gov/redmine/projects/otsdaq/wiki/SL6-7_Install_as_a\_User  
+https://github.com/art-daq/otsdaq/wiki/SL6-7_Install_as_a\_User  
 Then install instructions should work

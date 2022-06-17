@@ -32,7 +32,7 @@ directory (For the virtual machine, this is /opt/otsdaq-mrb-base):
     mrb newDev -f -q s46:e10:prof
     source localProducts*/setup
     cd srcs
-    mrb gitCheckout -d otsdaq_demo http://cdcvs.fnal.gov/projects/otsdaq-demo
+    mrb gitCheckout -d otsdaq_demo https://github.com/art-daq/otsdaq_demo.git
     mrb z
     mrbsetenv
     mrb b

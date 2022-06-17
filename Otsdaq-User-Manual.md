@@ -5,7 +5,7 @@
 ## **Installing *otsdaq***
 
 -   [Quick
-    Install](https://cdcvs.fnal.gov/redmine/projects/otsdaq/wiki/Quick_Install)
+    Install](https://github.com/art-daq/otsdaq/wiki/Quick_Install)
 -   [[SL6-7 Install as a User]]
 
 ## Updating *otsdaq*

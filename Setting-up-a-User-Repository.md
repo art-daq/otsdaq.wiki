@@ -13,7 +13,7 @@ Make a repository for your project:
 Add the desired otsdaq repository as an upstream for your repository,
 then fetch its branches:
 
-    git remote add upstream <link to desired otsdaq repository> #(e.g ssh://p-otsdaq@cdcvs.fnal.gov/cvs/projects/otsdaq)
+    git remote add upstream <link to desired otsdaq repository> #(e.g https://github.com/art-daq/otsdaq.git)
     git remote -v #to see your newly added remote
     git fetch upstream
 

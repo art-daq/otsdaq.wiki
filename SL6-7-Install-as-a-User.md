@@ -5,7 +5,7 @@
 ## Quick Start (from scratch, start here)
 
 For the quickest install, go here: [Quick
-Install](https://cdcvs.fnal.gov/redmine/projects/otsdaq/wiki/Quick_Install)  
+Install](https://github.com/art-daq/otsdaq/wiki/Quick_Install)  
 Otherwise, read on.
 
 #### **Choosing your computer**
@@ -112,12 +112,12 @@ Here you can find a list of <u>**[[Common Installation Issues\|Common
 Issues]]**</u>.
 
 For more info on how to use otsdaq, try the [User
-Manual](https://cdcvs.fnal.gov/redmine/projects/otsdaq/wiki/Otsdaq_User_Manual)
+Manual](https://github.com/art-daq/otsdaq/wiki/Otsdaq_User_Manual)
 .
 
 If you get any other errors during installation, notify us by opening a
 new issue here (you will need to login):  
-[New Issue](https://cdcvs.fnal.gov/redmine/projects/otsdaq/issues/new)
+[New Issue](https://github.com/art-daq/otsdaq/issues/new)
 
 Join the *otsdaq* user community <u>**email forum**</u>, to hear about
 news and updates, by sending a blank subject email to
@@ -137,15 +137,15 @@ at any time. You can choose one or many repositories to add.
 
 If you have write access to the repositories:
 
-    mrb gitCheckout ssh://p-otsdaq@cdcvs.fnal.gov/cvs/projects/otsdaq
-    mrb gitCheckout -d otsdaq_demo ssh://p-otsdaq@cdcvs.fnal.gov/cvs/projects/otsdaq-demo
-    mrb gitCheckout -d otsdaq_utilities ssh://p-otsdaq@cdcvs.fnal.gov/cvs/projects/otsdaq-utilities
-    mrb gitCheckout -d otsdaq_components ssh://p-components@cdcvs.fnal.gov/cvs/projects/components
+    mrb gitCheckout https://github.com/art-daq/otsdaq.git
+    mrb gitCheckout -d otsdaq_demo https://github.com/art-daq/otsdaq_demo.git
+    mrb gitCheckout -d otsdaq_utilities https://github.com/art-daq/otsdaq_utilities.git
+    mrb gitCheckout -d otsdaq_components https://github.com/art-daq/otsdaq_components.git
 
 Otherwise for read-only access to the repositories (you can modify the
 source, but will not be able to check-in your changes):
 
-    mrb gitCheckout -b develop http://cdcvs.fnal.gov/projects/otsdaq
-    mrb gitCheckout -b develop -d otsdaq_demo http://cdcvs.fnal.gov/projects/otsdaq-demo
-    mrb gitCheckout -b develop -d otsdaq_utilities http://cdcvs.fnal.gov/projects/otsdaq-utilities
-    mrb gitCheckout -b develop -d otsdaq_components http://cdcvs.fnal.gov/projects/components
+    mrb gitCheckout -b develop https://github.com/art-daq/otsdaq.git
+    mrb gitCheckout -b develop -d otsdaq_demo https://github.com/art-daq/otsdaq_demo.git
+    mrb gitCheckout -b develop -d otsdaq_utilities https://github.com/art-daq/otsdaq_utilities.git
+    mrb gitCheckout -b develop -d otsdaq_components https://github.com/art-daq/otsdaq_components.git
