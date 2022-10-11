@@ -65,7 +65,7 @@ Then from within your new empty folder, run the following:
 
      
     #download the quick-install script
-    wget https://goo.gl/rm1Ir1 -O ots_install.sh --no-check-certificate
+    wget https://raw.githubusercontent.com/art-daq/otsdaq_demo/develop/tools/quick-mrb-start.sh -O ots_install.sh --no-check-certificate
 
     #change permissions so you can execute the script
     chmod 755 ots_install.sh 
