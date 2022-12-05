@@ -103,7 +103,7 @@ bundles](http://scisoft.fnal.gov/scisoft/bundles/artdaq_demo/) and to
     #       This has already been done if you are developing on rulinux03!
     #
     export MRB_PROJECT=otsdaq
-    mrb newDev -f -q s114:e20:prof #gets latest version (still have to know qualifiers)
+    mrb newDev -f -q s118:e26:prof #gets latest version (still have to know qualifiers)
     # mrb newDev -v v2_05_02 -q s96:e19:prof  #target a version
 
     . $Base/local*/setup
