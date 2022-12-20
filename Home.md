@@ -9,8 +9,7 @@ becoming one), then you came to the right spot!
 \>A brief <u>**introduction**</u> to *otsdaq* is
 \*[here](http://otsdaq.fnal.gov/docs/otsdaq_brief_overview.pdf*)  
 \>  
-\>Instructions for how to <u>**[[SL6-7 Install as a
-User\|install]]**</u> and <u>**[[otsdaq User Manual]]**</u>
+Instructions for how to <u>**[[SL6-7 Install as a User]]**</u> and <u>**[[otsdaq User Manual]]**</u>
 *otsdaq* can be found
 \*[here](https://github.com/art-daq/otsdaq/wiki/Otsdaq_User_Manual*)  
 \>  
