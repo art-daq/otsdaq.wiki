@@ -41,7 +41,8 @@ or do as root) to make sure some basics are installed:
     yum install -y kde-baseapps #as root for kdialog
     yum install -y python2-devel elfutils-devel 
     yum install -y epel-release #repository to find libzstd and xxhash
-    yum install -y libzstd xxhash xxhash-devel pcre2
+    yum install -y libzstd xxhash xxhash-devel pcre2 
+    yum install -y xcb-util-wm xcb-util-image xcb-util-renderutil xcb-util-keysyms libxkbcommon-x11
 
 It is highly likely that you have a firewall so read section
 <u>**[[Common Installation Issues\|I can not access the web GUI from a
