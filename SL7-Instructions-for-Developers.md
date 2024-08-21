@@ -1,4 +1,4 @@
-# Instructions for Developers of OTSDAQ
+# SL7 Instructions for Developers of OTSDAQ
 
 Note: we use MRB.
 
