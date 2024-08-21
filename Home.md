@@ -1,4 +1,4 @@
-![](https://otsdaq.fnal.gov/logo.png)
+[![](https://otsdaq.fnal.gov/logo.png)](https://otsdaq.fnal.gov)
 
 # Off-the-Shelf DAQ Project Wiki
 
