@@ -19,10 +19,10 @@ Instructions for how to get started can be found here: <u>**[[AL9 Quick Install]
 ## Reporting a bug, idea, etc:
 
 >If you found a
-+*[bug](https://github.com/art-daq/otsdaq/issues*+),
+[**bug**](https://github.com/art-daq/otsdaq/issues),
 we want to fix it!  
 >  
->*[Here](https://github.com/art-daq/otsdaq/issues*)
+>With [**Issues**](https://github.com/art-daq/otsdaq/issues),
 you can <u>**submit a report**</u> for a bug, feature, support, idea,
 meeting, milestone, NOvA simulation request/problem, necessary
 maintenance, or review request.  
@@ -32,12 +32,12 @@ and/or make your report private.
 >(Note: You must login to submit a report. And please be sure to tell
 us which version of *otsdaq* you are using!)  
 >  
->Or to contact the core developers directly email otsdaq@fnal.gov
+>Or to contact the core developers directly, email otsdaq@fnal.gov
 
 ## Joining the email forum:
 
 >To hear about news and updates, you can join the *otsdaq* user
-community +\*[email forum](mailto:listserv@listserv.fnal.gov*+) by
+community [**email forum**](mailto:listserv@listserv.fnal.gov) by
 sending a blank subject email to listserv@listserv.fnal.gov with the
 body as follows:  
 >
@@ -45,19 +45,15 @@ body as follows:
     SUBSCRIBE OTSDAQ_USERS FIRSTNAME LASTNAME
 
   
-\>You can then post to the user community forum by sending an email to
+>You can then post to the user community forum by sending an email to
 otsdaq_users@fnal.gov
 
 ## Ongoing effort and items on the horizon:
 
-\>*otsdaq* started as a Fermilab +**[LDRD](http://ldrd.fnal.gov/*+)
-project. To learn more about LDRD from a Fermilab login,
-click**[here](http://ldrd.fnal.gov/*).  
-\>  
-\>Here are some useful links to see the <u>**newest *otsdaq*
-developments!**</u>  
-\>\> [Roadmap](https://github.com/art-daq/otsdaq/roadmap)  
-\>\> [Latest
+>*otsdaq* started as a Fermilab [**LDRD**](http://ldrd.fnal.gov/)
+project.  
+>  
+>Here is useful link to see the [Latest
 Activity](https://github.com/art-daq/otsdaq/activity)
 
 ## Fermilab Network Security notice:
