@@ -54,7 +54,7 @@ otsdaq_users@fnal.gov
 project.  
 >  
 >Here is useful link to see the [**Latest
-Activity**](https://github.com/art-daq/otsdaq/activity)
+Activity**](https://github.com/art-daq/otsdaq/activity) and [**artdaq/otsdaq Toolkit Issue/Assignment Summary**](https://github.com/orgs/art-daq/projects/1)
 
 ## Fermilab Network Security notice:
 
