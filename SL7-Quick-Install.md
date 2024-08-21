@@ -45,5 +45,5 @@ as yourself (but if it fails, you will need root access):
 
 If you have problems with the above instructions, you might find some
 help in these more detailed installation instructions:  
-\>[[SL6-7_Install_as_a\_User]]  
-\>[[Instructions_for_Developers]]
+[[SL6-7 Install as a User]] 
+[[Instructions_for_Developers]]
