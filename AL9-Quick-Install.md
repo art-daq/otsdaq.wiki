@@ -8,7 +8,7 @@ chmod +x ots-quick-spack-start.sh
 
 unset SPACK_ROOT # just in case there is another installation hanging around in your bash environment
 ./ots-quick-spack-start.sh --develop -w #if you have an upstream products area (from other installations), add upstream path, e.g. --upstream /mu2e/spack 
-
+```
 
 At this point, you should have the ots software installed in $PWD/spack and a link to the "environment" directory at $PWD/srcs (if the srcs link is missing due to historical reasons, please create it to $PWD/spack/var/spack/environments/ots-*).
 After making changes to the files there, you can `spack install` to make those changes active.
