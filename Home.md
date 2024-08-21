@@ -5,47 +5,42 @@
 If you are a **user** or **developer** of *otsdaq* (or thinking about
 becoming one), then you came to the right spot!
 
-\>\>Remember the public facing ots website is https://otsdaq.fnal.gov  
-\>A brief <u>**introduction**</u> to *otsdaq* is
-\*[here](http://otsdaq.fnal.gov/docs/otsdaq_brief_overview.pdf*)  
-\>  
-Instructions for how to <u>**[[SL6-7 Install as a User]]**</u> and <u>**[[otsdaq User Manual]]**</u>
-*otsdaq* can be found
-\*[here](https://github.com/art-daq/otsdaq/wiki/Otsdaq_User_Manual*)  
-\>  
-\>For more otsdaq <u>**tutorials and documentation**</u>, select the
-\*[Index by
-title](https://github.com/art-daq/otsdaq/wiki/index*)
-view.  
-\>  
-\>The latest *otsdaq* releases can be found
-\*[here](http://scisoft.fnal.gov/scisoft/packages/otsdaq/*).
+>>Remember the public facing ots website is https://otsdaq.fnal.gov.  
+>And here is a brief <u>[**introduction**](http://otsdaq.fnal.gov/docs/otsdaq_brief_overview.pdf)</u>.
+  
+>  
+Instructions for how to get started can be found here: <u>**[[AL9 Quick Install]]**</u> and <u>**[[otsdaq User Manual]]**</u>
+>  
+>For more otsdaq <u>**tutorials and documentation**</u>, go to https://otsdaq.fnal.gov.  
+>  
+>The latest *otsdaq* releases can be found
+*[here](http://scisoft.fnal.gov/scisoft/packages/otsdaq/*).
 
 ## Reporting a bug, idea, etc:
 
-\>If you found a
-+\*[bug](https://github.com/art-daq/otsdaq/issues/new*+),
+>If you found a
++*[bug](https://github.com/art-daq/otsdaq/issues*+),
 we want to fix it!  
-\>  
-\>\*[Here](https://github.com/art-daq/otsdaq/issues/new*)
+>  
+>*[Here](https://github.com/art-daq/otsdaq/issues*)
 you can <u>**submit a report**</u> for a bug, feature, support, idea,
 meeting, milestone, NOvA simulation request/problem, necessary
 maintenance, or review request.  
-\>  
-\>You have the option to assign this report to a specific developer
+>  
+>You have the option to assign this report to a specific developer
 and/or make your report private.  
-\>(Note: You must login to submit a report. And please be sure to tell
+>(Note: You must login to submit a report. And please be sure to tell
 us which version of *otsdaq* you are using!)  
-\>  
-\>Or to contact the core developers directly email otsdaq@fnal.gov
+>  
+>Or to contact the core developers directly email otsdaq@fnal.gov
 
 ## Joining the email forum:
 
-\>To hear about news and updates, you can join the *otsdaq* user
+>To hear about news and updates, you can join the *otsdaq* user
 community +\*[email forum](mailto:listserv@listserv.fnal.gov*+) by
 sending a blank subject email to listserv@listserv.fnal.gov with the
 body as follows:  
-\>
+>
 
     SUBSCRIBE OTSDAQ_USERS FIRSTNAME LASTNAME
 
