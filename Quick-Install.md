@@ -6,7 +6,7 @@ Here are the instructions for the quickest install of **Off-the-Shelf
 DAQ**. The result will be a folder called **ots/** with the source code
 updated and compiled (please let us know if you have problems by opening
 a ticket
-[here](https://github.com/art-daq/otsdaq/issues/new) if you
+[here](https://github.com/art-daq/otsdaq/issues) if you
 have issues):
 
 \# Find a Scientific Linux 7 machine, and download the install script
