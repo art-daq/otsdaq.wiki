@@ -1,9 +1,9 @@
 ![](https://otsdaq.fnal.gov/logo.png)
 
-# Quick Install
+# SL7 Quick Install
 
 Here are the instructions for the quickest install of **Off-the-Shelf
-DAQ**. The result will be a folder called **ots/** with the source code
+DAQ** on Scientific Linux 7. The result will be a folder called **ots/** with the source code
 updated and compiled (please let us know if you have problems by opening
 a ticket
 [here](https://github.com/art-daq/otsdaq/issues) if you
