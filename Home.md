@@ -13,8 +13,8 @@ Instructions for how to get started can be found here: <u>**[[AL9 Quick Install]
 >  
 >For more otsdaq <u>**tutorials and documentation**</u>, go to https://otsdaq.fnal.gov.  
 >  
->The latest *otsdaq* releases can be found
-*[here](http://scisoft.fnal.gov/scisoft/packages/otsdaq/*).
+>Historical *otsdaq* releases can be found
+*[here](http://scisoft.fnal.gov/scisoft/packages/otsdaq/).
 
 ## Reporting a bug, idea, etc:
 
