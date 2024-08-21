@@ -5,7 +5,7 @@
 If you are a **user** or **developer** of *otsdaq* (or thinking about
 becoming one), then you came to the right spot!
 
->>Remember the public facing ots website is https://otsdaq.fnal.gov.  
+>Remember the public facing ots website is https://otsdaq.fnal.gov.  
 >And here is a brief <u>[**introduction**](http://otsdaq.fnal.gov/docs/otsdaq_brief_overview.pdf)</u>.
   
 >  
