@@ -53,8 +53,8 @@ otsdaq_users@fnal.gov
 >*otsdaq* started as a Fermilab [**LDRD**](http://ldrd.fnal.gov/)
 project.  
 >  
->Here is useful link to see the [Latest
-Activity](https://github.com/art-daq/otsdaq/activity)
+>Here is useful link to see the [**Latest
+Activity**](https://github.com/art-daq/otsdaq/activity)
 
 ## Fermilab Network Security notice:
 
