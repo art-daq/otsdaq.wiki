@@ -4,6 +4,7 @@
 
 ## **Installing *otsdaq***
 
+-   [[AL9 Quick Install]]
 -   [[SL7 Quick Install]]
 -   [[SL6-7 Install as a User]]
 
