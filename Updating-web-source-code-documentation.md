@@ -6,11 +6,13 @@ There is a script that automatically pushes updates to the
 otsdaq.fnal.gov website:
 
     #You must run this script from an OTSDAQ installation directory
-    ${MRB_SOURCE}/otsdaq_utilities/tools/OnlineDocPushUpdate.sh <do NOT do mrb z> <only transfer main page>
+    ./srcs/otsdaq-utilities/tools/OnlineDocPushUpdate.sh 1 1 1 #<do NOT do mrb z> <only transfer main page> <transfer to dev area>
 
-    #for most cases, the default with no options is fine
+    #for full install, the default with no options is fine
 
 The result will end up here: https://otsdaq.fnal.gov/docs/code/otsdaq/
+
+To first check the result in the dev area, set to 1 and result will end up here: https://otsdaq.fnal.gov/docs/dev/otsdaq/
 
 This script will…
 
@@ -25,16 +27,16 @@ changing the main page frequently without recopying all the many doxygen
 docs.
 
 The extra meta docs are saved in
-${MRB_SOURCE}/otsdaq_utilities/onlineDoc
+ ./srcs/otsdaq-utilities/onlineDoc
 
-The doxygen docs are generated per repo into ${MRB_BUILDDIR}/<repo>/doc
-if CMakelists is setup properly in ${MRB_SOURCE}/<repo>/doc/
+The doxygen docs are generated per repo into <build>/<repo>/doc
+if CMakelists is setup properly in ./srcs//<repo>/doc/
 
 The version at the top of the main page seems to come from the
 local_products\* folder (not sure if possible to change in advance of a
 release?).
 
-CMakelist looks like this:
+CMakeList looks like this:
 
     include(artdaq_doxygen)
 
