@@ -27,10 +27,10 @@ changing the main page frequently without recopying all the many doxygen
 docs.
 
 The extra meta docs are saved in
- ./srcs/otsdaq-utilities/onlineDoc
+ `./srcs/otsdaq-utilities/onlineDoc`
 
-The doxygen docs are generated per repo into <build>/<repo>/doc
-if CMakelists is setup properly in ./srcs//<repo>/doc/
+The doxygen docs are generated per repo into `<build>/<repo>/doc`
+if CMakelists is setup properly in `./srcs/<repo>/doc/`
 
 The version at the top of the main page seems to come from the
 local_products\* folder (not sure if possible to change in advance of a
