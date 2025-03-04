@@ -21,6 +21,8 @@ Instructions for how to get started can be found here: <u>**[[AL9 Quick Install]
 >If you found a
 [**bug**](https://github.com/art-daq/otsdaq/issues),
 we want to fix it!  
+>
+>[Here](https://github.com/orgs/art-daq/projects/1/views/7) are the aggregated existing issues across all artdaq repos.
 >  
 >With [**Issues**](https://github.com/art-daq/otsdaq/issues),
 you can <u>**submit a report**</u> for a bug, feature, support, idea,
