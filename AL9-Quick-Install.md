@@ -2,12 +2,19 @@
 
 Make a working directory, and cd into it. The `ots-quick-spack-start.sh` script will create several files and subdirectories in this directory.
 ```
-# Get https://github.com/art-daq/otsdaq_demo/raw/develop/tools/ots-quick-spack-start.sh
+# Get installation script
 wget https://github.com/art-daq/otsdaq_demo/raw/develop/tools/ots-quick-spack-start.sh --no-check-certificate	 
 chmod +x ots-quick-spack-start.sh
 
-unset SPACK_ROOT # just in case there is another installation hanging around in your bash environment
-./ots-quick-spack-start.sh --develop -w --upstream /mu2e/spack #if you have an upstream products area (from other installations), add upstream path, e.g. --upstream /mu2e/spack --upstream /cvmfs/fermilab.opensciencegrid.org/products/artdaq/artdaq_spack
+# Just in case there is another installation hanging around in your bash environment
+unset SPACK_ROOT
+
+# You can install ots by itself
+./ots-quick-spack-start.sh --develop -w
+
+# Alternatively, if you have local upstream products areas from other installations, add them:
+# E.g. --upstream /mu2e/spack --upstream /cvmfs/fermilab.opensciencegrid.org/products/artdaq/artdaq_spack
+./ots-quick-spack-start.sh --develop -w --upstream /mu2e/spack
 ```
 
 At this point, you should have the ots software installed in $PWD/spack and a link to the "environment" directory at $PWD/srcs (if the srcs link is missing due to historical reasons, please create it to $PWD/spack/var/spack/environments/ots-*).
