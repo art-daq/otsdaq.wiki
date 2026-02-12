@@ -3,6 +3,12 @@
 Make a working directory, and cd into it. The `ots-quick-spack-start.sh` script will create several files and subdirectories in this directory.
 ```
 # Get installation script
+baseurl="https://raw.githubusercontent.com/art-daq/otsdaq-demo/refs/heads/develop/tools"
+target=$(curl -s "$baseurl/ots-quick-spack-start.sh") # Link to actual script
+
+curl "$baseurl/$target" -o ots-quick-spack-start.sh
+chmod +x quick-spack-start.sh   
+./quick-spack-start.sh        # get latest
 wget https://github.com/art-daq/otsdaq_demo/raw/develop/tools/ots-quick-spack-start.sh --no-check-certificate	 
 chmod +x ots-quick-spack-start.sh
 
