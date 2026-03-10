@@ -16,11 +16,11 @@ chmod +x ots-quick-spack-start.sh
 unset SPACK_ROOT
 
 # You can install ots by itself
-./ots-quick-spack-start.sh --develop -w
+./ots-quick-spack-start.sh --develop # Add -w to use ssh to check out the repositories, only if you have write access!
 
 # Alternatively, if you have local upstream products areas from other installations, add them:
 # E.g. --upstream /mu2e/spack --upstream /cvmfs/fermilab.opensciencegrid.org/products/artdaq/artdaq_spack
-./ots-quick-spack-start.sh --develop -w --upstream /mu2e/spack
+./ots-quick-spack-start.sh --develop --upstream /mu2e/spack
 ```
 
 At this point, you should have the ots software installed in $PWD/spack and a link to the "environment" directory at $PWD/srcs (if the srcs link is missing due to historical reasons, please create it to $PWD/spack/var/spack/environments/ots-*).
